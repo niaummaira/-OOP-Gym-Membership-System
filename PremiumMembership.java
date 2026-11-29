@@ -1,10 +1,4 @@
 
-package gymmembershipsystem;
-
-/**
- *
- * PROJECT OOP
- */
 public class PremiumMembership extends Membership{
     private double monthlyRate;
     private double trainerFee;
