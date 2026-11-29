@@ -1,9 +1,3 @@
-package gymmembershipsystem;
-
-/**
- *
- * PROJECT OOP
- */
 
 public class BasicMembership extends Membership {
     
