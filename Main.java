@@ -10,7 +10,13 @@ public class Main {
         int choice = 0;
         do {
             try {
-                System.out.print("\n1.Register 2.Search 3.Update 4.Display 5.Summary 6.Exit\nChoice: ");
+                System.out.println("\n1. Register");
+                System.out.println("2. Search");
+                System.out.println("3. Update");
+                System.out.println("4. Display");
+                System.out.println("5. Summary");
+                System.out.println("6. Exit");
+                System.out.print("Choice: ");
                 choice = sc.nextInt();
                 sc.nextLine();
                 switch (choice) {
