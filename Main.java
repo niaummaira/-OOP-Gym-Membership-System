@@ -25,7 +25,7 @@ public class Main {
                     case 3: updateMonths(); break;
                     case 4: displayAll(); break;
                     case 5: showSummary(); break;
-                    case 6: System.out.println("Goodbye!"); break;
+                    case 6: System.out.println("Goodbye:)"); break;
                     default: System.out.println("Choose 1 to 6.");
                 }
             } catch (InputMismatchException e) {
